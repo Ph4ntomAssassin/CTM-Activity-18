@@ -1,0 +1,108 @@
+Activity #18: Multi-Source SOC Investigation
+==========================================
+
+Name: Ph4ntomAssassin
+
+--------------------------------------------------
+[TASK 1] Find All Attackers
+--------------------------------------------------
+1. 45.67.89.10
+2. 103.21.44.55
+3. 198.51.100.23
+4. Multiple random IPs (noise traffic)
+
+--------------------------------------------------
+[TASK 2] Identify False Positive
+--------------------------------------------------
+Answer:
+45.67.89.10
+
+Explanation:
+This IP generates high traffic but does not perform successful login attempts or execute attacks.
+
+--------------------------------------------------
+[TASK 3] Detect Stealth Attacker
+--------------------------------------------------
+Answer:
+103.21.44.55
+
+Explanation:
+This attacker has fewer failed attempts but successfully logs in and continues the attack.
+
+--------------------------------------------------
+[TASK 4] Find Insider Threat
+--------------------------------------------------
+Answer:
+ado
+
+Explanation:
+The user accessed confidential files and copied data to an external device.
+
+--------------------------------------------------
+[TASK 5] Trace Full Attack Chain
+--------------------------------------------------
+Answer:
+Failed login attempts → Successful login → Backdoor execution → Malware execution → Privilege escalation → Data exfiltration
+
+--------------------------------------------------
+[TASK 6] Identify Most Dangerous Event
+--------------------------------------------------
+Answer:
+Data exfiltration
+
+Justification:
+Sensitive data was stolen, making it the highest impact stage of the attack.
+
+--------------------------------------------------
+[TASK 7] Correlation
+--------------------------------------------------
+Answer:
+103.21.44.55
+
+Explanation:
+This attacker performed login attempts, succeeded, executed payloads, and exfiltrated data.
+
+--------------------------------------------------
+[TASK 8] Who is More Dangerous
+--------------------------------------------------
+Main Suspects:
+1. 103.21.44.55
+2. 198.51.100.23
+
+Answer:
+103.21.44.55 is more dangerous because it successfully compromised the system and executed the full attack chain including malware execution and data exfiltration.
+
+--------------------------------------------------
+[TASK 9] Lateral Thinking Pattern
+--------------------------------------------------
+Answer:
+The stealth attacker used fewer login attempts but successfully compromised the system, unlike the noisy attacker with many failed attempts.
+
+--------------------------------------------------
+[FINAL CHALLENGE] Custom Detection SPL
+--------------------------------------------------
+index=cyberlab ("Accepted password" OR "backdoor" OR "ransomware" OR "outbound")
+| rex "from (?<ip>\d+\.\d+\.\d+\.\d+)"
+| stats count by ip
+
+Explanation:
+This query detects the stealth attacker by correlating login success, malware execution, and data exfiltration while ignoring noisy traffic.
+
+--------------------------------------------------
+[REAL ATTACK BREAKDOWN]
+--------------------------------------------------
+Primary Threat:
+103.21.44.55
+
+Noise:
+45.67.89.10
+
+Secondary Attacker:
+198.51.100.23
+
+Insider Threat:
+ado
+
+--------------------------------------------------
+END OF REPORT
+--------------------------------------------------

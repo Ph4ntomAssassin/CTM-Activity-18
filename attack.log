@@ -1,0 +1,44 @@
+May 23 14:14:08: Failed password for root from 45.67.89.10
+May 23 14:14:08: Failed password for admin from 103.21.44.55
+May 23 14:14:08: Failed password for guest from 198.51.100.23
+May 23 14:14:08: Failed password for root from 191.220.129.250
+May 23 14:14:09: Failed password for root from 45.67.89.10
+May 23 14:14:09: Failed password for admin from 103.21.44.55
+May 23 14:14:09: Failed password for guest from 198.51.100.23
+May 23 14:14:09: Failed password for root from 198.170.228.101
+May 23 14:14:10: Failed password for root from 45.67.89.10
+May 23 14:14:10: Failed password for guest from 198.51.100.23
+May 23 14:14:10: Failed password for root from 147.183.248.103
+May 23 14:14:12: Failed password for root from 45.67.89.10
+May 23 14:14:12: Failed password for guest from 198.51.100.23
+May 23 14:14:12: Failed password for root from 155.15.71.176
+May 23 14:14:13: Failed password for root from 45.67.89.10
+May 23 14:14:13: Failed password for guest from 198.51.100.23
+May 23 14:14:13: Failed password for root from 196.139.186.59
+May 23 14:14:14: Failed password for admin from 45.67.89.10
+May 23 14:14:14: Failed password for root from 45.67.89.10
+May 23 14:14:14: Failed password for guest from 45.67.89.10
+May 23 14:14:14: Failed password for test from 45.67.89.10
+May 23 14:14:14: User received phishing email with malicious link
+May 23 14:14:14: Accepted password for admin from 103.21.44.55
+May 23 14:14:14: User admin executed backdoor.sh
+May 23 14:14:14: Backdoor connection established to 103.21.44.55:4444
+May 23 14:14:14: User admin downloaded file ransomware.exe
+May 23 14:14:14: File ransomware.exe executed
+May 23 14:14:14: Suspicious PowerShell command executed in memory
+May 23 14:14:14: User root privileges escalated
+May 23 14:14:14: File /etc/shadow accessed
+May 23 14:14:14: Large outbound transfer to 103.21.44.55:8080 detected
+May 23 14:14:14: SQL Injection attempt detected ' OR 1=1 -- from 198.51.100.23
+May 23 14:14:14: Possible MITM attack detected from 198.51.100.23
+May 23 14:14:14: DNS response altered for bank.com to 164.77.255.4
+May 23 14:14:14: High traffic detected from botnet node 45.67.89.10
+May 23 14:14:14: High traffic detected from botnet node 45.67.89.10
+May 23 14:14:14: High traffic detected from botnet node 45.67.89.10
+May 23 14:14:14: High traffic detected from botnet node 45.67.89.10
+May 23 14:14:14: High traffic detected from botnet node 45.67.89.10
+May 23 14:14:14: User ado accessed confidential file payroll.xlsx
+May 23 14:14:14: User ado copied data to external device
+May 23 14:14:14: User ado watched gOLD movi3s hehe XD
+May 23 14:14:14: Third-party software update installed with malicious payload
+May 23 14:14:14: Unknown exploit behavior detected in system process
